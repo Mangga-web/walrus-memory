@@ -33,7 +33,7 @@ hex = "0.4"
 # `app_auth.rs` design (branch feature/eng-1783-hosted-connect-memwal-flow-
 # for-web-apps, PR #193, unmerged). See services/server/src/oauth.rs.
 aes-gcm = "0.10"
-rand = "0.8"
+rand = "0.9"
 blake2 = "0.10"
 ipnet = "2"
 zeroize = "1"
@@ -55,7 +55,7 @@ tracing = "0.1"
 tracing-subscriber = { version = "0.3", features = ["env-filter", "json"] }
 prometheus = "0.13"
 opentelemetry = { version = "0.31", features = ["logs", "trace"] }
-opentelemetry_sdk = { version = "0.31", features = ["logs", "rt-tokio", "trace"] }
+opentelemetry_sdk = { version = "0.32", features = ["logs", "rt-tokio", "trace"] }
 opentelemetry-otlp = { version = "0.31", default-features = false, features = ["http-json", "logs", "reqwest-blocking-client", "trace"] }
 opentelemetry-appender-tracing = "0.31"
 tracing-opentelemetry = "0.32"
